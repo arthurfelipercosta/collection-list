@@ -1,6 +1,3 @@
-Passo 12: Componente CarImageInput
-Adapte o CoverImageInput.tsx:
-
 // src/components/CarImageInput.tsx
 
 import React from 'react';

@@ -1,6 +1,3 @@
-Passo 11: Tela de Detalhes (CarDetailScreen)
-Esta será a tela mais complexa, adaptada do TitleDetailScreen.tsx:
-
 // src/screens/CarDetailScreen.tsx
 
 import React, { useState, useEffect } from 'react';
@@ -13,8 +10,8 @@ import {
     KeyboardAvoidingView,
     Platform,
     ScrollView,
-    Picker
 } from 'react-native';
+import { Picker } from '@react-native-picker/picker';
 import { useNavigation, useRoute } from '@react-navigation/native';
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { AntDesign } from '@expo/vector-icons';

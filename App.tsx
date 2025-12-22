@@ -16,7 +16,7 @@ import { AuthProvider } from '@/context/AuthContext';
 import CarListScreen from '@/screens/CarListScreen';
 import CarDetailScreen from '@/screens/CarDetailScreen';
 import StatisticsScreen from '@/screens/StatisticsScreen';
-import SettingsScreen from '@/screens/SettingsScreen';
+// import SettingsScreen from '@/screens/SettingsScreen';
 import LoginScreen from '@/screens/LoginScreen';
 import ChangePasswordScreen from '@/screens/ChangePasswordScreen';
 import ProfileScreen from '@/screens/ProfileScreen';
@@ -67,6 +67,7 @@ function AppNavigator() {
             headerRight: () => <ThemeToggleButton />,
           }}
         />
+        {/* 
         <Stack.Screen
           name='Settings'
           component={SettingsScreen}
@@ -74,7 +75,7 @@ function AppNavigator() {
             title: 'Configurações',
             headerRight: () => <ThemeToggleButton />,
           }}
-        />
+        /> */}
         <Stack.Screen
           name='Statistics'
           component={StatisticsScreen}

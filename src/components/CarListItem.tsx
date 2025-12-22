@@ -1,6 +1,3 @@
-asso 10: Componente CarListItem
-Adapte o TitleListItem.tsx:
-
 // src/components/CarListItem.tsx
 
 import React from 'react';
@@ -42,7 +39,7 @@ const CarListItem: React.FC<CarListItemProps> = ({ item, onDelete, onShortPress,
             ) : (
                 <View style={styles.thumbnailPlaceholder} />
             )}
-            
+
             <TouchableOpacity
                 onPress={onShortPress}
                 onLongPress={onLongPress}

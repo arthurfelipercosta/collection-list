@@ -4,11 +4,11 @@
 export interface Car {
     id: string;                    // ID único
     name: string;                  // Nome do carro (ex: "Ferrari 488")
-    brand: string;                 // Marca (ex: "Ferrari")
-    manufacture: string;           // Marca (ex: "Hot Wheels")
-    year: number;                  // Ano de fabricação
-    scale: string;                 // Escala (ex: "1:18", "1:24")
-    condition: 'mint' | 'excellent' | 'good' | 'fair' | 'poor'; // Estado de conservação
+    brand?: string;                // Marca (ex: "Ferrari")
+    manufacture?: string;          // Marca (ex: "Hot Wheels")
+    year?: number;                 // Ano de fabricação
+    scale?: string;                // Escala (ex: "1:18", "1:24")
+    condition?: 'mint' | 'excellent' | 'good' | 'fair' | 'poor'; // Estado de conservação
     purchasePrice?: number;        // Preço de compra
     currentValue?: number;         // Valor atual estimado
     purchaseDate?: string;         // Data de compra (ISO string)
